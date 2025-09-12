@@ -27,7 +27,59 @@ class MainActivity : ComponentActivity() {
                 }
             }
         }
+        weed02Variadles()
     }
+}
+private fun week02Functions(){
+    /*println("Week 02: Functions")
+
+    fun greet(name: String) = "Hello, $name!"
+    println(greet("Android developer"))
+    */
+    println("== Kotlin Functions")
+
+    fun greet(name: String): String {
+        return "Hello, $name!"
+    }
+
+
+    fun add(a: Int, b: Int) = a + b
+
+
+    fun introduce(name: String, age: Int = 19){
+        println("My name is $name abd I'm $age years old")
+    }
+
+    println(greet("Kotlin"))
+    println("Sum: ${add(5, -71)}")
+    introduce("Kim",7)
+    introduce("Park")
+}
+private fun weed02Variadles(){
+   /* println("weed02Variadles")
+
+    val courseName = "Mobile Programming"
+    //courseName = "IOR Programming"
+    var week = 2
+    println("Course : $courseName")
+    println("Week : $week")
+    */
+    println("== Kotlin Variadles ==")
+
+    // val(immutable) vs var(mutable)
+    val name = "Android"
+    var version = 8
+
+    println("Hello $name &version")
+    val age: Int =23
+    val height: Double = 176.2
+    val isStudent: Boolean = false
+
+    println("Age: &age, Hight: $height, Student: $isStudent")
+
+    var nickname: String? = null
+    nickname = "juseong"
+    println("Nickname: $nickname ${nickname?.length}")
 }
 
 @Composable
